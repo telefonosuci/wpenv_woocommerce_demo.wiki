@@ -1,1 +1,0 @@
-Follow this guide to configure your development environment.
